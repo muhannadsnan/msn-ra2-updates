@@ -1,6 +1,141 @@
 {
-  "latest": "1.24.1",
+  "latest": "1.25",
   "versions": [
+    {
+      "version": "1.25",
+      "date": "2026-12-25",
+      "title": "[8] Snow Valley v2.0 (Megawealth)",
+      "description": "New map for Megawealth: [8] Snow Valley v2.0. Taller map, three big cliff islands in the middle plus a two-player top-right plateau, 6-lane-wide entrances, flat ground to build on, more oil derricks.",
+      "restart": true,
+      "files": [
+        {
+          "path": "MsnUpdator.exe",
+          "sha256": "a43e00c8bba3d9b65b4203c16b25a3842a85a39a45fdf0bffb162ed28e8fbe51",
+          "size": 35840,
+          "asset": "a43e00c8bba3d9b6_MsnUpdator.exe"
+        },
+        {
+          "path": "updateconfig.ini",
+          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
+          "size": 279,
+          "asset": "c90006eb1869e5a3_updateconfig.ini"
+        },
+        {
+          "path": "Resources/Config/UpdaterConfig_Live.ini",
+          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
+          "size": 279,
+          "asset": "c90006eb1869e5a3_Resources__Config__UpdaterConfig_Live.ini"
+        },
+        {
+          "path": "Resources/Config/UpdaterConfig_PreRelease.ini",
+          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
+          "size": 279,
+          "asset": "c90006eb1869e5a3_Resources__Config__UpdaterConfig_PreRelease.ini"
+        },
+        {
+          "path": "Resources/Config/UpdaterConfig_Dev.ini",
+          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
+          "size": 279,
+          "asset": "c90006eb1869e5a3_Resources__Config__UpdaterConfig_Dev.ini"
+        },
+        {
+          "path": "Resources/Config/UpdaterConfig_Legacy.ini",
+          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
+          "size": 279,
+          "asset": "c90006eb1869e5a3_Resources__Config__UpdaterConfig_Legacy.ini"
+        },
+        {
+          "path": "cncnet.mix",
+          "sha256": "d670fd4fd6654ea76743871101f41264a1831fb0ba00d1b740897a494b09408b",
+          "size": 40321680,
+          "asset": "d670fd4fd6654ea7_cncnet.mix"
+        },
+        {
+          "path": "CnCNet-Spawner.dll",
+          "sha256": "c8412ea4cd6fcbbeaf84dee89eb687bc99d9f3c7725a5badc51d305713936735",
+          "size": 871424,
+          "asset": "c8412ea4cd6fcbbe_CnCNet-Spawner.dll"
+        },
+        {
+          "path": "INI/Game Options/Mega Nuke.ini",
+          "sha256": "c1ab30952ffb42938eecbba1be646c37dd04174b955748679ef197f5c20a8df4",
+          "size": 5307,
+          "asset": "c1ab30952ffb4293_INI__Game_Options__Mega_Nuke.ini"
+        },
+        {
+          "path": "Resources/ClientDefinitions.ini",
+          "sha256": "3053d06f57246b780adf0dc8736612158fa9297681ad330341dce98ecbf523a8",
+          "size": 3254,
+          "asset": "3053d06f57246b78_Resources__ClientDefinitions.ini"
+        },
+        {
+          "path": "Maps/Custom/DEFCON_v2.0.map",
+          "sha256": "6e9e69a782962ae2e8fab1ed0c38e256bc9e1ede62456211ae2381b89fd63755",
+          "size": 254889,
+          "asset": "6e9e69a782962ae2_Maps__Custom__DEFCON_v2.0.map"
+        },
+        {
+          "path": "Maps/Custom/DEFCON_v2_MW.map",
+          "sha256": "0268aef347ebe643772982dbb0bc55ffe121992edf13a06c79991e5aeb1803ce",
+          "size": 256038,
+          "asset": "0268aef347ebe643_Maps__Custom__DEFCON_v2_MW.map"
+        },
+        {
+          "path": "Maps/Custom/SnowValley_v2.map",
+          "sha256": "932998145168fd346e04db50b3d7cdb1f3f2ee4900ab151a4e814b9468894f75",
+          "size": 474942,
+          "asset": "932998145168fd34_Maps__Custom__SnowValley_v2.map"
+        },
+        {
+          "path": "Maps/Custom/SnowValley_v2.png",
+          "sha256": "f548f82e0b3b9eeb79992ffcdae44112e819afcd9317ea60b771ed3bd31b2bfd",
+          "size": 499693,
+          "asset": "f548f82e0b3b9eeb_Maps__Custom__SnowValley_v2.png"
+        },
+        {
+          "path": "INI/Game Options/AI/Extreme AI Beta.ini",
+          "sha256": "c47c01426869373003d82c673e637e0cc264cc909afd077b79bddb0206c4a50e",
+          "size": 220157,
+          "asset": "c47c014268693730_INI__Game_Options__AI__Extreme_AI_Beta.ini"
+        },
+        {
+          "path": "Resources/GameLobbyBase.ini",
+          "sha256": "c7d31cc7c4e9d58ccfd6d92eed645a4cfb4023cfa843588479d384159fc50c2d",
+          "size": 19220,
+          "asset": "c7d31cc7c4e9d58c_Resources__GameLobbyBase.ini"
+        },
+        {
+          "path": "Resources/MultiplayerGameLobby.ini",
+          "sha256": "e205d0f33e7c68e258d852a42932e03c6c1adad586eda2fc22c17a69b3e95d95",
+          "size": 2434,
+          "asset": "e205d0f33e7c68e2_Resources__MultiplayerGameLobby.ini"
+        },
+        {
+          "path": "Resources/SkirmishLobby.ini",
+          "sha256": "7a8cbdab5d98f0166b4ba332e191d3bfc8457eba800e8381587d3022ea1ca4ad",
+          "size": 275,
+          "asset": "7a8cbdab5d98f016_Resources__SkirmishLobby.ini"
+        },
+        {
+          "path": "Resources/LANLobby.ini",
+          "sha256": "0c40305b21f11b34dcddd0f884f69f99d0ddf70267f102231cc104d89e6925d5",
+          "size": 449,
+          "asset": "0c40305b21f11b34_Resources__LANLobby.ini"
+        },
+        {
+          "path": "Resources/Fonts.ini",
+          "sha256": "e5e59b3233eec7c9e06880aab65ae1389435712f9c57a7970ad46bfa0b2c83ee",
+          "size": 773,
+          "asset": "e5e59b3233eec7c9_Resources__Fonts.ini"
+        },
+        {
+          "path": "Resources/Translations/en/Translation.ini",
+          "sha256": "7dd0d530c3cc51680d5912fdd81b9185818187cb69e6c28b133b81db6d795325",
+          "size": 362,
+          "asset": "7dd0d530c3cc5168_Resources__Translations__en__Translation.ini"
+        }
+      ]
+    },
     {
       "version": "1.24.1",
       "date": "2026-12-24",
@@ -436,111 +571,6 @@
           "sha256": "fbd650b52f236eea7393fe92fcc6a4e6ba44bca256939b07612b50b8830897f1",
           "size": 449,
           "asset": "fbd650b52f236eea_Resources__LANLobby.ini"
-        },
-        {
-          "path": "Resources/Fonts.ini",
-          "sha256": "e5e59b3233eec7c9e06880aab65ae1389435712f9c57a7970ad46bfa0b2c83ee",
-          "size": 773,
-          "asset": "e5e59b3233eec7c9_Resources__Fonts.ini"
-        },
-        {
-          "path": "Resources/Translations/en/Translation.ini",
-          "sha256": "7dd0d530c3cc51680d5912fdd81b9185818187cb69e6c28b133b81db6d795325",
-          "size": 362,
-          "asset": "7dd0d530c3cc5168_Resources__Translations__en__Translation.ini"
-        }
-      ]
-    },
-    {
-      "version": "1.22",
-      "date": "2026-11-22",
-      "title": "Nightmare AI: always anti-air, 2 big power plants",
-      "description": "Nightmare AI: it always keeps one anti-air group (30 IFVs, 15 Flak Tracks or 30 Gattling tanks) from the start, and builds a second one as soon as you own aircraft, Rocketeers or Floating Discs. It runs on 2 power plants with practically unlimited power (one spare) and no nuclear reactor, so you must drain or destroy both to black it out. It responds twice as hard to attacks on its base. Everything from v1.21 stays.",
-      "restart": true,
-      "files": [
-        {
-          "path": "MsnUpdator.exe",
-          "sha256": "a43e00c8bba3d9b65b4203c16b25a3842a85a39a45fdf0bffb162ed28e8fbe51",
-          "size": 35840,
-          "asset": "a43e00c8bba3d9b6_MsnUpdator.exe"
-        },
-        {
-          "path": "updateconfig.ini",
-          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
-          "size": 279,
-          "asset": "c90006eb1869e5a3_updateconfig.ini"
-        },
-        {
-          "path": "Resources/Config/UpdaterConfig_Live.ini",
-          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
-          "size": 279,
-          "asset": "c90006eb1869e5a3_Resources__Config__UpdaterConfig_Live.ini"
-        },
-        {
-          "path": "Resources/Config/UpdaterConfig_PreRelease.ini",
-          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
-          "size": 279,
-          "asset": "c90006eb1869e5a3_Resources__Config__UpdaterConfig_PreRelease.ini"
-        },
-        {
-          "path": "Resources/Config/UpdaterConfig_Dev.ini",
-          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
-          "size": 279,
-          "asset": "c90006eb1869e5a3_Resources__Config__UpdaterConfig_Dev.ini"
-        },
-        {
-          "path": "Resources/Config/UpdaterConfig_Legacy.ini",
-          "sha256": "c90006eb1869e5a3269a868dcba56f52f8cf45a81b62e9b95d1a675563192f2e",
-          "size": 279,
-          "asset": "c90006eb1869e5a3_Resources__Config__UpdaterConfig_Legacy.ini"
-        },
-        {
-          "path": "cncnet.mix",
-          "sha256": "d670fd4fd6654ea76743871101f41264a1831fb0ba00d1b740897a494b09408b",
-          "size": 40321680,
-          "asset": "d670fd4fd6654ea7_cncnet.mix"
-        },
-        {
-          "path": "CnCNet-Spawner.dll",
-          "sha256": "c8412ea4cd6fcbbeaf84dee89eb687bc99d9f3c7725a5badc51d305713936735",
-          "size": 871424,
-          "asset": "c8412ea4cd6fcbbe_CnCNet-Spawner.dll"
-        },
-        {
-          "path": "INI/Game Options/Mega Nuke.ini",
-          "sha256": "c1ab30952ffb42938eecbba1be646c37dd04174b955748679ef197f5c20a8df4",
-          "size": 5307,
-          "asset": "c1ab30952ffb4293_INI__Game_Options__Mega_Nuke.ini"
-        },
-        {
-          "path": "INI/Game Options/AI/Extreme AI Beta.ini",
-          "sha256": "8b229580bad923ffc1284270008b73493ac2261c59e5cf22b0976d7f83b9ab2b",
-          "size": 216522,
-          "asset": "8b229580bad923ff_INI__Game_Options__AI__Extreme_AI_Beta.ini"
-        },
-        {
-          "path": "Resources/GameLobbyBase.ini",
-          "sha256": "c7d31cc7c4e9d58ccfd6d92eed645a4cfb4023cfa843588479d384159fc50c2d",
-          "size": 19220,
-          "asset": "c7d31cc7c4e9d58c_Resources__GameLobbyBase.ini"
-        },
-        {
-          "path": "Resources/MultiplayerGameLobby.ini",
-          "sha256": "e205d0f33e7c68e258d852a42932e03c6c1adad586eda2fc22c17a69b3e95d95",
-          "size": 2434,
-          "asset": "e205d0f33e7c68e2_Resources__MultiplayerGameLobby.ini"
-        },
-        {
-          "path": "Resources/SkirmishLobby.ini",
-          "sha256": "7a8cbdab5d98f0166b4ba332e191d3bfc8457eba800e8381587d3022ea1ca4ad",
-          "size": 275,
-          "asset": "7a8cbdab5d98f016_Resources__SkirmishLobby.ini"
-        },
-        {
-          "path": "Resources/LANLobby.ini",
-          "sha256": "77356375504c0afbe7cad8c77ba6091b30f5294edc45c3535d1860003097797a",
-          "size": 449,
-          "asset": "77356375504c0afb_Resources__LANLobby.ini"
         },
         {
           "path": "Resources/Fonts.ini",
